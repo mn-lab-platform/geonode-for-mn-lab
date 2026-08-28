@@ -1,0 +1,8 @@
+{% extends "account/email/base_message.txt" %}
+{% load account %}
+{% load i18n %}
+
+{% block content %}{% autoescape off %}{% user_display user as user_display %}You're receiving this e-mail because user {{ user_display }} has given this e-mail address to register an account on Mare Nostrum Repository (repo.mn.cenagis.edu.pl).
+
+To confirm this is correct, go to {{ activate_url }}
+{% endautoescape %}{% endblock %}

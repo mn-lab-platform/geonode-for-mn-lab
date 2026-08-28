@@ -1,0 +1,1 @@
+{{ inviter_name }} is inviting you to join Mare Nostrum Repository

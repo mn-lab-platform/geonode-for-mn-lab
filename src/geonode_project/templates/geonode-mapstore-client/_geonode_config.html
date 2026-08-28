@@ -1,0 +1,12 @@
+{% extends 'geonode-mapstore-client/_geonode_config.html' %}
+{% load static %}
+{% block override_local_config %}
+<script>
+    window.__GEONODE_CONFIG__.overrideLocalConfig = function(localConfig, _) {
+        // Here the localConfig can be overridden and/or extended
+        return localConfig;
+    };
+</script>
+    <link rel="stylesheet" href="{% static 'css/changetagsdialog.css' %}">
+    <script src="{% static 'js/changetagsdialog.js' %}"></script>
+{% endblock %}

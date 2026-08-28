@@ -1,0 +1,19 @@
+Dear Sir/Madam,
+
+{{ inviter_name }} is inviting you to join Mare Nostrum Repository.
+
+To accept the invitation, please register here:
+{{ invite_url }}
+
+Once your account is activated, you can contact {{ inviter_name }} if you wish to join their group(s).
+
+{{ inviter_name }} is a member of the following group(s):
+{% for group in groups %}
+- {{ group }}
+{% empty %}
+- (none listed)
+{% endfor %}
+
+We look forward to seeing you on the platform.
+
+The Mare Nostrum Support

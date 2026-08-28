@@ -1,0 +1,7 @@
+{% load i18n %}{% autoescape off %}Hello from Mare Nostrum Repository!
+
+{% block content %}{% endblock %}
+
+Thank you for using Mare Nostrum Repository.
+repo.mn.cenagis.edu.pl
+{% endautoescape %}
